@@ -1,0 +1,27 @@
+[project]
+name = "notifly"
+version = "0.1.0"
+description = "A Python package for sending Emails and Notifications"
+authors = [
+    {name = "Kumza Zainab",email = "kumzazainab8@gmail.com"}
+]
+readme = "README.md"
+packages = [{ include = "pippkg" }]
+requires-python = ">=3.11"
+dependencies = [
+    "aiosmtplib (>=4.0.2,<5.0.0)",
+    "pydantic (>=2.11.7,<3.0.0)",
+    "pydantic-settings (>=2.10.1,<3.0.0)",
+    "pytest (>=8.4.2,<9.0.0)",
+    "requests (>=2.32.5,<3.0.0)",
+    "stripe (>=12.5.1,<13.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.1"
+
